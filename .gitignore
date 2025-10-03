@@ -14,3 +14,5 @@ pids/
 *.pid.lock
 .idea/
 .vscode/
+package.json
+package-lock.json
