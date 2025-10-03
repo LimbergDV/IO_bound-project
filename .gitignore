@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.local
+.DS_Store
+logs/
+pm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+coverage/
+pm-debug.log
+pids/
+*.pid
+*.seed
+*.pid.lock
+.idea/
+.vscode/

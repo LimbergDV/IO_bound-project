@@ -1,0 +1,22 @@
+{
+  "name": "io-bound",
+  "version": "1.0.0",
+  "description": "Concurrent Programming IO Bound Project",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LimbergDV/IO_bound-project.git"
+  },
+  "author": "limbergDV/diedgo05",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/LimbergDV/IO_bound-project/issues"
+  },
+  "homepage": "https://github.com/LimbergDV/IO_bound-project#readme",
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
