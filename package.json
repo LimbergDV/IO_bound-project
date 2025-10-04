@@ -17,6 +17,7 @@
   },
   "homepage": "https://github.com/LimbergDV/IO_bound-project#readme",
   "dependencies": {
+    "busboy": "^1.6.0",
     "dotenv": "^17.2.3"
   }
 }
