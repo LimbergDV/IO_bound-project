@@ -1,0 +1,8 @@
+{
+  "message": "Archivo guardado",
+  "info": {
+    "file": "C:\\ruta\\storage\\file_1696273930.txt",
+    "size": 28,
+    "created": "2025-10-02T06:22:10.123Z"
+  }
+}

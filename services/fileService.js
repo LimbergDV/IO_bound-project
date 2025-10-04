@@ -4,6 +4,10 @@ const { Worker } = require('worker_threads');
 
 const storagePath = path.join(__dirname, '../storage');
 
+if (!fs.existsSync(storagePath)) {
+  fs.mkdirSync(storagePath, { recursive: true });
+}
+
 exports.listFiles = () => {
   return fs.readdirSync(storagePath);
 };
