@@ -16,3 +16,4 @@ pids/
 .vscode/
 package.json
 package-lock.json
+storage/

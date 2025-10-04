@@ -3,7 +3,10 @@ const fs = require('fs');
 
 fs.stat(workerData, (err, stats) => {
   if (err) {
-    parentPort.postMessage({ error: 'Error procesando archivo' });
+    parentPort.postMessage({
+       error: 'Error procesando archivo',
+       details: err
+       });
   } else {
     parentPort.postMessage({ 
       file: workerData, 
