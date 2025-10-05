@@ -13,7 +13,6 @@ const getMimeType = (fileName) => {
       '.txt': 'text/plain',
       '.pdf': 'application/pdf',
       '.mp4': 'video/mp4',
-      // Agrega más tipos según necesites
     };
     return mimeTypes[ext] || 'application/octet-stream';
   };
